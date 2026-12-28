@@ -1,0 +1,23 @@
+Petal and Filament: credits and rights notice
+
+CREDITS
+
+- Film: concept, creative direction and on-screen text by Gal Omri. Story development, design, animation, music and sound generated with AI (Claude, by Anthropic) from that direction.
+- Poster: generated with AI (ChatGPT image generation, by OpenAI) and selected by Gal Omri. It is a promotional illustration, not a frame from the film, and its character differs from the film's.
+- ImagineAI Creation #009.
+
+These credits describe how the works were made. They do not mean that Anthropic or OpenAI endorses or is affiliated with the project.
+
+RIGHTS
+
+The film and poster are offered here for free, non-commercial viewing.
+
+Any rights that Gal Omri holds in these works are reserved. No open-source, Creative Commons or other public licence is granted, and no permission is given to redistribute, modify or sell them, except where applicable law allows it.
+
+Because parts of these works were generated with AI, copyright protection may be limited or unavailable in some countries. This notice does not claim exclusive copyright in any material that the law does not protect.
+
+This repository is hosted on GitHub. GitHub's Terms of Service give GitHub and its users certain rights in public repositories, including viewing and forking on GitHub. This notice does not limit those rights and adds none.
+
+Third-party names and trademarks belong to their owners.
+
+The works are provided as they are, without warranty of any kind, including any warranty of ownership or non-infringement.
